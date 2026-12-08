@@ -1,8 +1,8 @@
-# ADR-0006: Kiểm thử workflow Docs Quality Check (cố ý thiếu mục hệ quả)
+# ADR-0006: Kiểm thử workflow Docs Quality Check
 
 ## Status
 
-Proposed (2026-12-08)
+Accepted (2026-12-08)
 
 ## Context
 
@@ -10,4 +10,10 @@ Tạo ADR mẫu trên nhánh `test/adr-missing-consequences` để kiểm chứn
 
 ## Decision
 
-Tạm thời bỏ qua mục hệ quả ở commit này để quan sát GitHub Actions báo lỗi (màu đỏ), sau đó mới bổ sung đầy đủ để workflow chuyển sang trạng thái thành công (màu xanh).
+Bổ sung đầy đủ 4 mục bắt buộc (`Status`, `Context`, `Decision`, `Consequences`) sau khi đã xác nhận workflow báo lỗi ở commit thiếu mục hệ quả.
+
+## Consequences
+
+Tích cực: chứng minh quy trình Docs-as-code tự động phát hiện thiếu sót cấu trúc ADR trên Pull Request trước khi gộp vào `main`.
+
+Tiêu cực và rủi ro: bước kiểm tra bằng `grep -q` chỉ tìm chuỗi ký tự mà không kiểm tra neo đầu dòng (`^## Consequences`), nên nếu văn bản trong phần thân có nhắc đúng chuỗi này thì kiểm tra có thể bỏ lọt; cần nâng cấp lên `grep -qE "^## "` nếu muốn chặt chẽ hơn.
