@@ -1,4 +1,4 @@
-# ADR-0006: Kiểm thử workflow Docs Quality Check (cố ý thiếu Consequences)
+# ADR-0006: Kiểm thử workflow Docs Quality Check (cố ý thiếu mục hệ quả)
 
 ## Status
 
@@ -10,4 +10,4 @@ Tạo ADR mẫu trên nhánh `test/adr-missing-consequences` để kiểm chứn
 
 ## Decision
 
-Tạm thời bỏ qua mục `## Consequences` ở commit đầu tiên để quan sát GitHub Actions báo lỗi (màu đỏ), sau đó bổ sung đầy đủ để workflow chuyển sang trạng thái thành công (màu xanh).
+Tạm thời bỏ qua mục hệ quả ở commit này để quan sát GitHub Actions báo lỗi (màu đỏ), sau đó mới bổ sung đầy đủ để workflow chuyển sang trạng thái thành công (màu xanh).
